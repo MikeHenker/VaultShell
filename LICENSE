@@ -1,0 +1,63 @@
+MIT License
+
+Copyright (c) 2024 VaultShell Development Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+This software incorporates components from the following projects:
+
+1. Windows API Libraries
+   - Copyright (c) Microsoft Corporation
+   - Licensed under Microsoft Software License Terms
+
+2. Standard C++ Library
+   - Copyright (c) Various contributors
+   - Licensed under various open source licenses
+
+3. MinGW-w64 Compiler Collection (optional dependency)
+   - Copyright (c) MinGW-w64 contributors
+   - Licensed under various licenses including MIT, GPL, and BSD
+
+===============================================================================
+
+ADDITIONAL TERMS FOR PLUGINS
+
+VaultShell plugins created by users are subject to their own licensing terms.
+The VaultShell Development Team is not responsible for the licensing or
+content of third-party plugins.
+
+Plugin developers are encouraged to:
+- Include appropriate license information in their plugins
+- Respect intellectual property rights
+- Follow responsible disclosure for security issues
+
+===============================================================================
+
+DISCLAIMER
+
+VaultShell is provided "as is" without warranty of any kind. Use at your own
+risk. The developers are not responsible for any damage or data loss that may
+occur from using this software.
+
+For support, visit: https://github.com/vaultshell/vaultshell
+For security issues, email: security@vaultshell.org
